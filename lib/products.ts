@@ -22,7 +22,7 @@ export const TIERS: Tier[] = [
       "Basic analytics",
     ],
     highlighted: false,
-    priceId: "price_starter_replace_me",
+    priceId: "price_1TmI3rAwTqkT4vi7dQQc6Zo1",
   },
   {
     id: "pro",
@@ -37,7 +37,7 @@ export const TIERS: Tier[] = [
       "Team collaboration",
     ],
     highlighted: true,
-    priceId: "price_pro_replace_me",
+    priceId: "price_1TmI4XAwTqkT4vi7ZofZuS5R",
   },
   {
     id: "business",
@@ -52,7 +52,7 @@ export const TIERS: Tier[] = [
       "99.9% uptime SLA",
     ],
     highlighted: false,
-    priceId: "price_business_replace_me",
+    priceId: "price_1TmI4yAwTqkT4vi7K6Z7W3Ad",
   },
 ];
 
